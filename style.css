@@ -1,0 +1,25 @@
+body{
+    text-align: center;
+}
+
+.ballon-container{
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: self-end;
+}
+
+#ballon{
+    width: 60px;
+    height: 80px;
+    border-radius: 50% 50% 45% 45%;
+    background: red;
+    transition: width 0.3s, height 0.3s;
+}
+
+button {
+  margin-top: 30px;
+  padding: 12px 25px;
+  font-size: 18px;
+  cursor: pointer;
+}
