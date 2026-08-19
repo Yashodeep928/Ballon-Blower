@@ -3,17 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ballon-Blower</title>
+    <title>3D Balloon Blow Game</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Ballon Air Simulation</h1>
+     <canvas id="game"></canvas>
 
-    <div class="ballon-container">
-        <div id="ballon"></div>
+     <div class="hud">
+        <h2>Balloon Blow</h2>
+        <div class="label">Air</div>
+        <div class="meter">
+            <div id="airFill" class="meter-fill"></div>
+        </div>
+
+         <div class="label">Pressure</div>
+    <div class="meter">
+      <div id="pressureFill" class="meter-fill"></div>
     </div>
 
-    <button id="fillButton">Fill Air</button>
-    <script src="index.js"></script>
+    <div id="status">Hold the button to blow air</div>
+     </div>
+      <div class="controls">
+    <button id="blowBtn">HOLD TO BLOW</button>
+    <br />
+    <button id="restartBtn">Restart</button>
+    <div class="help">Release the button and air will escape.</div>
+  </div>
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"
+      }
+    }
+  </script>
+  <script type="module" src="index.js"></script>
 </body>
 </html>
